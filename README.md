@@ -7,7 +7,7 @@ Live Markdown preview for VS Code that updates as you type and scrolls with your
 [![CI](https://github.com/parthpatel021/md-preview/actions/workflows/ci.yml/badge.svg)](https://github.com/parthpatel021/md-preview/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-<!-- TODO: demo GIF goes here: ![Typing in a Markdown file while the preview follows](assets/demo.gif) -->
+![Typing in a Markdown file while the preview updates and scrolls along](assets/demo.gif)
 
 ## Install
 
